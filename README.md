@@ -1,2 +1,3 @@
 # ENGR151
-ENGR151 Course Projects Collection
+
+UM-SJTU Joint Institute ENGR151 Course Projects Collection
