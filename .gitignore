@@ -1,0 +1,85 @@
+# ==============================
+# Build
+# ==============================
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+*.out
+*.i*   # preprocessed files
+*.ii
+*.s
+
+# ==============================
+# OS files
+# ==============================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+# Thumbnails
+._*
+# Linux
+*~
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==============================
+# Editor / IDE
+# ==============================
+# Visual Studio
+*.VC.db
+*.VC.VC.opendb
+*.sdf
+*.ipch
+*.user
+*.opensdf
+*.ncb
+*.suo
+*.tlb
+*.pdb
+*.idb
+*.ipch
+*.aps
+*.ncb
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+# CLion
+.idea/
+*.iml
+# VS Code
+.vscode/
+*.code-workspace
+
+# ==============================
+# CMake generated files
+# ==============================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+Testing/
+CTestTestfile.cmake
+
+# ==============================
+# Other
+# ==============================
+*.log
+*.tmp
+*.swp
+*.bak
+*.rej
+*.clangd
+*.zip
+*.pcd
+.cache/
